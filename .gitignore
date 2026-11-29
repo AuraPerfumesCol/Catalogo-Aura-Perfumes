@@ -1,5 +1,6 @@
 # Temporales y pruebas
 extracted_test/
+Publicidad/
 __pycache__/
 *.py[cod]
 *$py.class

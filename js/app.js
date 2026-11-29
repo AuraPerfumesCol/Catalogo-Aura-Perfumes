@@ -243,42 +243,64 @@ function renderCategorySections() {
   container.innerHTML = sectionsHtml;
 }
 
+// Map gender & presentation size to its official HD studio bottle photo
+function getBottleImageForPerfume(gender, size) {
+  const collection = gender === 'caballero' ? 'caballero' : 'dama';
+  const validSizes = ['10ml', '30ml', '50ml', '100ml'];
+  const safeSize = validSizes.includes(size) ? size : '50ml';
+  return `assets/brand/envases/envase_${safeSize}_${collection}_hd.jpg`;
+}
+
 // Render Individual Perfume Card
 function renderPerfumeCard(p) {
   const activeSize = state.selectedSizes[p.id] || '50ml';
   const activePrice = p.prices[activeSize] || 35000;
   const formattedPrice = formatPriceCOP(activePrice);
+  const bottleImg = getBottleImageForPerfume(p.gender, activeSize);
+  const inspirationImg = `assets/inspirations/${p.id}.png?v=4`;
+  const sizeLabel = activeSize.replace('ml', ' ml');
 
-  const accordPills = p.notes.slice(0, 5).map(note => 
-    `<span class="accord-pill" data-accord="${note.toLowerCase()}">${note}</span>`
-  ).join('');
+  const barWidths = [100, 88, 76, 66, 56];
+  const accordBars = p.notes.slice(0, 5).map((note, idx) => {
+    const widthPct = barWidths[idx] || 56;
+    return `<div class="accord-bar-item" data-accord="${escapeHtml(note.toLowerCase())}" style="width:${widthPct}%">${escapeHtml(note)}</div>`;
+  }).join('');
 
   return `
     <article class="perfume-card" id="card-${p.id}">
-      <div class="card-image-box" onclick="openImageModal('${p.image}', '${escapeHtml(p.name)} - ${escapeHtml(p.inspiration)}')">
-        <img src="${p.image}" alt="${escapeHtml(p.name)} - Aura Perfumes" loading="lazy">
+      <div class="card-stage-hd" id="stage-${p.id}" onclick="openCardBottleModal('${p.id}')">
+        <span class="card-size-pill-hd" id="size-pill-${p.id}">Envase Real · ${sizeLabel}</span>
+
+        <div class="card-bottle-wrap">
+          <img src="${bottleImg}" alt="${escapeHtml(p.name)} - Envase AURA ${sizeLabel}" class="card-bottle-hd" id="bottle-${p.id}" loading="lazy">
+        </div>
+
+        <div class="card-inspiration-float" title="Inspiración: ${escapeHtml(p.inspiration)}">
+          <span class="card-inspiration-float-label">INSPIRACIÓN</span>
+          <img src="${inspirationImg}" alt="Inspiración ${escapeHtml(p.inspiration)}" loading="lazy" onerror="this.parentElement.style.display='none'">
+        </div>
+
         <div class="card-zoom-overlay">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
-          <span>Click para Ampliar</span>
+          <span>Ampliar Envase</span>
         </div>
       </div>
 
       <div class="card-content">
         <div class="card-title-row">
-          <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.25rem;">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem;">
             <h4 class="card-perfume-name">${escapeHtml(p.name)}</h4>
-            ${p.popular ? '<span class="card-badge-popular" style="position:static; margin:0; box-shadow:none;">★ Destacado</span>' : ''}
+            ${p.popular ? '<span class="card-badge-popular">★ Destacado</span>' : ''}
           </div>
           <div class="card-inspiration-tag">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+            <span class="insp-prefix">Inspirado en:</span>
             <span>${escapeHtml(p.inspiration)}</span>
           </div>
         </div>
 
-        <p class="card-tagline">${escapeHtml(p.tagline)}</p>
-
-        <div class="accords-tags-wrapper">
-          ${accordPills}
+        <div class="accords-heading">Acordes Principales</div>
+        <div class="accord-bars-list">
+          ${accordBars}
         </div>
 
         <div class="card-bottom-actions">
@@ -309,7 +331,16 @@ function renderPerfumeCard(p) {
   `;
 }
 
-// Update Size Selection on a Card
+// Open zoom modal for the currently selected HD bottle size of a card
+function openCardBottleModal(perfumeId) {
+  const perfume = state.perfumes.find(p => p.id === perfumeId);
+  if (!perfume) return;
+  const activeSize = state.selectedSizes[perfumeId] || '50ml';
+  const bottleImg = getBottleImageForPerfume(perfume.gender, activeSize);
+  openImageModal(bottleImg, `${perfume.name} (${activeSize.replace('ml', ' ml')}) · Inspirado en ${perfume.inspiration}`);
+}
+
+// Update Size Selection on a Card (updates price, HD bottle image & WhatsApp link)
 function selectCardSize(perfumeId, size) {
   state.selectedSizes[perfumeId] = size;
   const card = document.getElementById(`card-${perfumeId}`);
@@ -330,6 +361,23 @@ function selectCardSize(perfumeId, size) {
     const waLinkEl = card.querySelector('.btn-whatsapp-order');
     if (waLinkEl) {
       waLinkEl.href = getDirectWhatsAppLink(perfume, size);
+    }
+    const sizePillEl = document.getElementById(`size-pill-${perfumeId}`);
+    if (sizePillEl) {
+      sizePillEl.textContent = `Envase Real · ${size.replace('ml', ' ml')}`;
+    }
+    const bottleEl = document.getElementById(`bottle-${perfumeId}`);
+    if (bottleEl) {
+      const nextSrc = getBottleImageForPerfume(perfume.gender, size);
+      if (!bottleEl.getAttribute('src') || !bottleEl.getAttribute('src').endsWith(nextSrc)) {
+        bottleEl.classList.add('is-switching');
+        setTimeout(() => {
+          bottleEl.src = nextSrc;
+          bottleEl.alt = `${perfume.name} - Envase AURA ${size.replace('ml', ' ml')}`;
+          bottleEl.onload = () => bottleEl.classList.remove('is-switching');
+          setTimeout(() => bottleEl.classList.remove('is-switching'), 260);
+        }, 120);
+      }
     }
   }
 }

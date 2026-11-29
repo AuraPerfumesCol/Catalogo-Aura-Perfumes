@@ -1,9 +1,9 @@
 /* ========================================================
    AURA PARFUM INSPIRE - LUXURY DESIGN SYSTEM
-   Modern, Mobile-First, Unified Typography (Plus Jakarta Sans)
+   Modern, Mobile-First, Typography: Jost + DM Sans
    ======================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Jost:wght@500;600;700;800&display=swap');
 
 :root {
   /* Aura Palette - Extracted from official Logo Aura */
@@ -41,8 +41,9 @@
   --radius-lg: 20px;
   --radius-full: 9999px;
   
-  /* UNIFIED TYPOGRAPHY ACROSS ENTIRE APPLICATION */
-  --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  /* LUXURY TYPOGRAPHY PAIR: Jost (Display) + DM Sans (Body/UI) */
+  --font-display: 'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-main: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   
   --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-smooth: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
@@ -928,59 +929,145 @@ body {
   background: var(--bg-card-hover);
 }
 
-.card-image-box {
+/* HD Visual Stage: Real AURA Studio Bottle + Floating Inspiration Reference */
+.card-stage-hd {
   position: relative;
   width: 100%;
-  aspect-ratio: 2.1 / 1;
-  min-height: 200px;
-  background: radial-gradient(circle at center, rgba(197, 158, 89, 0.06) 0%, rgba(12, 12, 12, 0.95) 100%);
+  aspect-ratio: 1.38 / 1;
+  min-height: 245px;
+  background: #0c0c0d;
   overflow: hidden;
   cursor: pointer;
   border-bottom: 1px solid var(--border-subtle);
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   flex-shrink: 0;
-  padding: 0.5rem;
+  padding: 0.75rem 0.9rem;
 }
 
-.card-image-box img {
-  width: 100%;
+.card-bottle-wrap {
+  width: 66%;
   height: 100%;
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.card-bottle-hd {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: 100%;
   object-fit: contain;
-  transition: transform 0.4s ease;
+  display: block;
+  transition: opacity 0.25s ease, transform 0.35s ease;
+}
+
+.card-bottle-hd.is-switching {
+  opacity: 0.2;
+  transform: scale(0.95);
+}
+
+.perfume-card:hover .card-bottle-hd {
+  transform: scale(1.03);
+}
+
+.card-size-pill-hd {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  z-index: 3;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  background: rgba(24, 20, 14, 0.84);
+  border: 1px solid rgba(197, 158, 89, 0.45);
+  padding: 0.24rem 0.65rem;
+  border-radius: var(--radius-full);
+  backdrop-filter: blur(6px);
+}
+
+.card-inspiration-float {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 31%;
+  max-width: 126px;
+  min-width: 96px;
+  height: 70%;
+  max-height: 176px;
+  background: rgba(22, 20, 18, 0.92);
+  border: 1px solid rgba(197, 158, 89, 0.42);
+  border-radius: 14px;
+  padding: 0.45rem 0.4rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+  z-index: 3;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.perfume-card:hover .card-inspiration-float {
+  transform: translateY(-2px);
+  border-color: var(--gold-primary);
+}
+
+.card-inspiration-float-label {
+  font-family: var(--font-display);
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #f5d076;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.card-inspiration-float img {
+  width: 100%;
+  height: calc(100% - 16px);
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
 }
 
 @media (max-width: 680px) {
-  .card-image-box {
-    aspect-ratio: 16 / 11;
-    min-height: 240px;
-    max-height: 310px;
-    padding: 0.85rem;
+  .card-stage-hd {
+    aspect-ratio: 1.32 / 1;
+    min-height: 235px;
+    padding: 0.65rem;
+  }
+  .card-inspiration-float {
+    width: 32%;
+    min-width: 92px;
+    height: 72%;
   }
 }
 
-
-.perfume-card:hover .card-image-box img {
-  transform: scale(1.02);
-}
-
 .card-badge-popular {
+  font-family: var(--font-display);
   background: var(--gold-gradient);
   color: #0c0c0c;
   font-size: 0.68rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 0.25rem 0.6rem;
+  padding: 0.25rem 0.65rem;
   border-radius: var(--radius-full);
+  flex-shrink: 0;
 }
 
 .card-zoom-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.35);
+  background: rgba(0, 0, 0, 0.32);
   opacity: 0;
   display: flex;
   align-items: center;
@@ -990,15 +1077,16 @@ body {
   font-size: 0.8rem;
   font-weight: 600;
   transition: opacity var(--transition-fast);
+  z-index: 4;
 }
 
-.card-image-box:hover .card-zoom-overlay {
+.card-stage-hd:hover .card-zoom-overlay {
   opacity: 1;
 }
 
-/* Card Content - Standardized Heights */
+/* Card Content - Clean & Uncluttered */
 .card-content {
-  padding: 1.25rem;
+  padding: 1.25rem 1.25rem 1.2rem;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -1006,99 +1094,191 @@ body {
 }
 
 .card-title-row {
-  margin-bottom: 0.35rem;
-  min-height: 52px;
+  margin-bottom: 0.9rem;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  gap: 0.28rem;
 }
 
 .card-perfume-name {
-  font-size: 1.3rem;
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--gold-light);
+  margin: 0;
+  line-height: 1.15;
+}
+
+[data-theme="light"] .card-perfume-name {
   color: var(--text-primary);
-  margin-bottom: 0.2rem;
-  line-height: 1.2;
 }
 
 .card-inspiration-tag {
   display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: 0.85rem;
-  color: var(--gold-primary);
+  align-items: flex-start;
+  gap: 0.38rem;
+  font-family: var(--font-main);
+  font-size: 0.98rem;
+  color: var(--text-primary);
   font-weight: 600;
+  line-height: 1.3;
+}
+
+.card-inspiration-tag .insp-prefix {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Olfactory Accord Bars (Razor-Sharp CSS) */
+.accords-heading {
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-primary);
+  margin-bottom: 0.5rem;
+}
+
+.accord-bars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.36rem;
+  margin-bottom: 1.15rem;
+}
+
+.accord-bar-item {
+  font-family: var(--font-main);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.3rem 0.72rem;
+  border-radius: 7px;
+  color: #ffffff;
+  background: linear-gradient(90deg, rgba(168, 129, 58, 0.88), rgba(140, 106, 44, 0.78));
+  text-transform: capitalize;
+  line-height: 1.25;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
 }
 
-.card-tagline {
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-  line-height: 1.4;
-  margin: 0.5rem 0 0.75rem;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
+.accord-bar-item[data-accord*="dulce"],
+.accord-bar-item[data-accord*="caramelo"],
+.accord-bar-item[data-accord*="miel"],
+.accord-bar-item[data-accord*="cereza"],
+.accord-bar-item[data-accord*="frambuesa"] {
+  background: linear-gradient(90deg, #d84b5a, #c03a49);
+  color: #ffffff;
+}
+
+.accord-bar-item[data-accord*="avainillado"],
+.accord-bar-item[data-accord*="vainilla"],
+.accord-bar-item[data-accord*="lactónico"],
+.accord-bar-item[data-accord*="coco"],
+.accord-bar-item[data-accord*="cremoso"] {
+  background: linear-gradient(90deg, #f3e19e, #e5cf7e);
+  color: #191610;
+}
+
+.accord-bar-item[data-accord*="cítrico"],
+.accord-bar-item[data-accord*="frutado"],
+.accord-bar-item[data-accord*="frutal"],
+.accord-bar-item[data-accord*="tropical"],
+.accord-bar-item[data-accord*="durazno"],
+.accord-bar-item[data-accord*="mango"] {
+  background: linear-gradient(90deg, #efb246, #df9b2e);
+  color: #18140d;
+}
+
+.accord-bar-item[data-accord*="cálido especiado"],
+.accord-bar-item[data-accord*="especiado"],
+.accord-bar-item[data-accord*="canela"],
+.accord-bar-item[data-accord*="ámbar"],
+.accord-bar-item[data-accord*="oriental"] {
+  background: linear-gradient(90deg, #c25624, #a84518);
+  color: #ffffff;
+}
+
+.accord-bar-item[data-accord*="amaderado"],
+.accord-bar-item[data-accord*="cuero"],
+.accord-bar-item[data-accord*="pachulí"],
+.accord-bar-item[data-accord*="tabaco"],
+.accord-bar-item[data-accord*="oud"],
+.accord-bar-item[data-accord*="café"] {
+  background: linear-gradient(90deg, #8f6845, #765436);
+  color: #ffffff;
+}
+
+.accord-bar-item[data-accord*="fresco"],
+.accord-bar-item[data-accord*="marino"],
+.accord-bar-item[data-accord*="acuático"],
+.accord-bar-item[data-accord*="ozónico"],
+.accord-bar-item[data-accord*="verde"],
+.accord-bar-item[data-accord*="aromático"] {
+  background: linear-gradient(90deg, #4db6c6, #389bab);
+  color: #0e1a1c;
+}
+
+.accord-bar-item[data-accord*="rosas"],
+.accord-bar-item[data-accord*="floral"],
+.accord-bar-item[data-accord*="jazmín"],
+.accord-bar-item[data-accord*="violeta"],
+.accord-bar-item[data-accord*="iris"] {
+  background: linear-gradient(90deg, #e07a9f, #cc648a);
+  color: #ffffff;
+}
+
+.accord-bar-item[data-accord*="floral blanco"] {
+  background: linear-gradient(90deg, #eceae4, #dedad0);
+  color: #1c1a17;
+}
+
+.accord-bar-item[data-accord*="almizclado"],
+.accord-bar-item[data-accord*="atalcado"],
+.accord-bar-item[data-accord*="empolvado"] {
+  background: linear-gradient(90deg, #d7b2c7, #c59cb4);
+  color: #1c1619;
+}
+
+/* Display font accents */
+.brand-text h1,
+.hero-title,
+.section-header-title,
+.category-active-title,
+.subcategory-title,
+.card-dynamic-price,
+.presentation-size,
+.presentation-price,
+.footer-logo {
+  font-family: var(--font-display);
+}
+
+.presentation-img-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-height: 190px;
+  border-radius: 14px;
   overflow: hidden;
-  min-height: 2.8em;
-  max-height: 2.8em;
-}
-
-/* Accord Pills - Natural Wrap for Zero Cutoff */
-.accords-tags-wrapper {
+  background: #0c0c0d;
+  border: 1px solid rgba(197, 158, 89, 0.25);
+  margin-bottom: 1.1rem;
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
   align-items: center;
-  margin-bottom: 1rem;
+  justify-content: center;
 }
 
-.accord-pill {
-  font-size: 0.73rem;
-  font-weight: 500;
-  padding: 0.25rem 0.65rem;
-  border-radius: var(--radius-full);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  color: var(--text-secondary);
-  text-transform: capitalize;
-  white-space: nowrap;
-  line-height: 1.25;
+.presentation-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.35s ease;
 }
 
-
-.accord-pill[data-accord*="dulce"], .accord-pill[data-accord*="caramelo"], .accord-pill[data-accord*="miel"] {
-  background: rgba(239, 83, 80, 0.15);
-  border-color: rgba(239, 83, 80, 0.3);
-  color: #ff8a80;
-}
-.accord-pill[data-accord*="avainillado"], .accord-pill[data-accord*="lactónico"] {
-  background: rgba(255, 238, 88, 0.12);
-  border-color: rgba(255, 238, 88, 0.25);
-  color: #fff59d;
-}
-.accord-pill[data-accord*="cítrico"], .accord-pill[data-accord*="frutado"], .accord-pill[data-accord*="tropical"] {
-  background: rgba(255, 167, 38, 0.15);
-  border-color: rgba(255, 167, 38, 0.3);
-  color: #ffb74d;
-}
-.accord-pill[data-accord*="amaderado"], .accord-pill[data-accord*="cuero"], .accord-pill[data-accord*="cálido especiado"] {
-  background: rgba(141, 110, 99, 0.2);
-  border-color: rgba(141, 110, 99, 0.35);
-  color: #bcaaa4;
-}
-.accord-pill[data-accord*="fresco"], .accord-pill[data-accord*="marino"], .accord-pill[data-accord*="acuático"], .accord-pill[data-accord*="ozónico"] {
-  background: rgba(77, 208, 225, 0.15);
-  border-color: rgba(77, 208, 225, 0.3);
-  color: #80deea;
-}
-.accord-pill[data-accord*="rosas"], .accord-pill[data-accord*="floral"] {
-  background: rgba(240, 98, 146, 0.15);
-  border-color: rgba(240, 98, 146, 0.3);
-  color: #f48fb1;
+.presentation-card:hover .presentation-img-wrap img {
+  transform: scale(1.05);
 }
 
 /* Card Bottom Actions */
