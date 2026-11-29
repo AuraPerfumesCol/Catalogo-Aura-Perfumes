@@ -1372,7 +1372,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1409,7 +1409,7 @@
       "caballero",
       "unisex"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": true
   },
   {
@@ -1445,7 +1445,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1481,7 +1481,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1517,7 +1517,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Gourmand & Especiados Nocturnos",
+    "subcategory": "Gourmand Dulces",
     "is_unisex": false
   },
   {
@@ -1553,7 +1553,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Gourmand & Especiados Nocturnos",
+    "subcategory": "Gourmand Dulces",
     "is_unisex": false
   },
   {
@@ -1584,7 +1584,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1619,7 +1619,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1654,7 +1654,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1689,7 +1689,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1723,7 +1723,7 @@
       "caballero",
       "unisex"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": true
   },
   {
@@ -1759,7 +1759,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1790,7 +1790,7 @@
       "caballero",
       "unisex"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": true
   },
   {
@@ -1826,7 +1826,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1859,7 +1859,7 @@
       "caballero",
       "unisex"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": true
   },
   {
@@ -1895,7 +1895,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": false
   },
   {
@@ -1931,7 +1931,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1965,7 +1965,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": false
   },
   {
@@ -2001,7 +2001,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -2036,7 +2036,7 @@
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -2071,7 +2071,7 @@
       "caballero",
       "unisex"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": true
   }
 ]

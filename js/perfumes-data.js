@@ -1,3 +1,4 @@
+// Catálogo Oficial Aura - Base de datos sincronizada
 const PERFUMES_DATA = [
   {
     "page": 2,
@@ -1372,7 +1373,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1409,7 +1410,7 @@ const PERFUMES_DATA = [
       "caballero",
       "unisex"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": true
   },
   {
@@ -1445,7 +1446,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1481,7 +1482,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1517,7 +1518,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Gourmand & Especiados Nocturnos",
+    "subcategory": "Gourmand Dulces",
     "is_unisex": false
   },
   {
@@ -1553,7 +1554,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Gourmand & Especiados Nocturnos",
+    "subcategory": "Gourmand Dulces",
     "is_unisex": false
   },
   {
@@ -1584,7 +1585,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1619,7 +1620,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1654,7 +1655,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1689,7 +1690,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1723,7 +1724,7 @@ const PERFUMES_DATA = [
       "caballero",
       "unisex"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": true
   },
   {
@@ -1759,7 +1760,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1790,7 +1791,7 @@ const PERFUMES_DATA = [
       "caballero",
       "unisex"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": true
   },
   {
@@ -1826,7 +1827,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -1859,7 +1860,7 @@ const PERFUMES_DATA = [
       "caballero",
       "unisex"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": true
   },
   {
@@ -1895,7 +1896,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": false
   },
   {
@@ -1931,7 +1932,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -1965,7 +1966,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Cítricos & Enérgicos",
+    "subcategory": "Cítricos",
     "is_unisex": false
   },
   {
@@ -2001,7 +2002,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Frescos & Acuáticos",
+    "subcategory": "Frescos",
     "is_unisex": false
   },
   {
@@ -2036,7 +2037,7 @@ const PERFUMES_DATA = [
     "genders": [
       "caballero"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": false
   },
   {
@@ -2071,11 +2072,7 @@ const PERFUMES_DATA = [
       "caballero",
       "unisex"
     ],
-    "subcategory": "Amaderados & Elegantes",
+    "subcategory": "Amaderados",
     "is_unisex": true
   }
 ];
-
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = PERFUMES_DATA;
-}

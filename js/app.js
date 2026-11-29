@@ -27,9 +27,9 @@ document.addEventListener('DOMContentLoaded', () => {
   updateCartBadge();
   renderCartItems();
   
-  // Check URL hash for direct category link (e.g. #dama, #caballero)
+  // Check URL hash for direct category link (e.g. #dama, #caballero, #unisex)
   const hash = window.location.hash.replace('#', '').toLowerCase();
-  if (['dama', 'caballero'].includes(hash)) {
+  if (['dama', 'caballero', 'unisex'].includes(hash)) {
     navigateToCategory(hash);
   } else {
     navigateToPortal();
@@ -115,8 +115,9 @@ function updateCategoryHeader() {
   const countEl = document.getElementById('categoryActiveCount');
   
   const categoryMeta = {
-    dama: { title: '🌸 Colección Dama', icon: '🌸' },
-    caballero: { title: '🎩 Colección Caballero', icon: '🎩' }
+    dama: { title: 'Colección Dama' },
+    caballero: { title: 'Colección Caballero' },
+    unisex: { title: 'Colección Unisex' }
   };
 
   const currentMeta = categoryMeta[state.selectedCategory] || categoryMeta.dama;
@@ -132,6 +133,9 @@ function updateCategoryHeader() {
 
 // Get Fragrances for currently selected gender category
 function getPerfumesForActiveCategory() {
+  if (state.selectedCategory === 'unisex') {
+    return state.perfumes.filter(p => p.is_unisex || (Array.isArray(p.genders) && p.genders.includes('unisex')));
+  }
   return state.perfumes.filter(p => p.gender === state.selectedCategory);
 }
 
@@ -151,16 +155,15 @@ function renderSubcategoryTabs() {
 
   let html = `
     <button type="button" class="subcat-tab-btn ${state.activeSubcategory === 'all' ? 'active' : ''}" onclick="selectSubcategory('all')">
-      Ver Todas (${perfumes.length})
+      Todas
     </button>
   `;
 
   subcats.forEach(subcat => {
-    const count = perfumes.filter(p => p.subcategory === subcat).length;
     const isActive = state.activeSubcategory === subcat;
     html += `
       <button type="button" class="subcat-tab-btn ${isActive ? 'active' : ''}" onclick="selectSubcategory('${escapeHtml(subcat)}')">
-        ${escapeHtml(subcat)} (${count})
+        ${escapeHtml(subcat)}
       </button>
     `;
   });

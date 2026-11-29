@@ -519,16 +519,16 @@ body {
   color: #fff;
 }
 
-/* 2 Main Category Cards: Dama and Caballero */
+/* 3 Main Category Cards: Dama, Caballero and Unisex */
 .portal-cards-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  max-width: 940px;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1180px;
   margin: 0 auto 3.5rem;
-  gap: 1.8rem;
+  gap: 1.5rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 960px) {
   .portal-cards-grid {
     grid-template-columns: 1fr;
     max-width: 480px;
@@ -617,32 +617,45 @@ body {
 }
 
 .portal-card-icon {
-  width: 72px;
-  height: 72px;
+  width: 74px;
+  height: 74px;
   margin: 0 auto 1.35rem;
   border-radius: 50%;
-  background: rgba(18, 18, 18, 0.65);
+  background: radial-gradient(circle at 30% 30%, rgba(42, 34, 20, 0.85), rgba(14, 14, 16, 0.82));
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 1.5px solid var(--gold-primary);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2.2rem;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(197, 158, 89, 0.15);
+  color: #f5d076;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.55), inset 0 0 12px rgba(245, 208, 118, 0.14);
   transition: all var(--transition-fast);
 }
 
+.portal-card-icon svg {
+  width: 34px;
+  height: 34px;
+  stroke: #f5d076;
+  filter: drop-shadow(0 0 8px rgba(245, 208, 118, 0.32));
+  transition: transform var(--transition-fast);
+}
+
 .portal-card:hover .portal-card-icon {
-  transform: scale(1.1);
+  transform: scale(1.08);
   border-color: var(--gold-light);
   box-shadow: var(--gold-glow);
 }
 
+.portal-card:hover .portal-card-icon svg {
+  transform: scale(1.06);
+}
+
 .portal-card-title {
+  font-family: var(--font-display);
   font-size: 2rem;
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
   margin-bottom: 0.35rem;
   color: #ffffff;
   line-height: 1.1;
@@ -776,34 +789,36 @@ body {
   border: 1px solid var(--border-subtle);
 }
 
-/* Subcategories Sticky Navigation Bar */
+/* Subcategories Sticky Navigation Bar — Editorial Minimalist (Option 1) */
 .category-nav-sticky {
   position: sticky;
   top: 66px;
   z-index: 80;
   background: var(--bg-glass);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--border-subtle);
-  padding: 0.85rem 1.1rem;
-  margin-bottom: 2rem;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-}
-
-.category-search-row {
-  margin-bottom: 0.75rem;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.55rem 0.25rem 0;
+  margin-bottom: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
 }
 
 .subcategories-tabs-scroll {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 1.5rem;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scroll-behavior: smooth;
-  padding: 0.35rem 0.2rem 0.6rem;
+  padding: 0.15rem 0.1rem 0;
   scrollbar-width: none;
+  flex: 1;
 }
 
 .subcategories-tabs-scroll::-webkit-scrollbar {
@@ -811,42 +826,99 @@ body {
 }
 
 .subcat-tab-btn {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  background: transparent;
+  border: none;
   color: var(--text-secondary);
-  font-size: 0.82rem;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
   font-weight: 600;
-  padding: 0.45rem 1.1rem;
-  border-radius: var(--radius-full);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.65rem 0.1rem 0.85rem;
+  border-radius: 0;
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
-  transition: all var(--transition-fast);
+  transition: color var(--transition-fast);
+}
+
+.subcat-tab-btn::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gold-gradient);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .subcat-tab-btn:hover {
   color: var(--text-primary);
-  border-color: var(--border-subtle);
 }
 
 .subcat-tab-btn.active {
-  background: var(--gold-gradient);
-  color: #0c0c0c;
-  border-color: transparent;
+  color: var(--gold-light);
   font-weight: 700;
-  box-shadow: 0 4px 12px rgba(197, 158, 89, 0.25);
 }
 
-@media (max-width: 680px) {
+[data-theme="light"] .subcat-tab-btn.active {
+  color: var(--gold-dark);
+}
+
+.subcat-tab-btn.active::after {
+  transform: scaleX(1);
+}
+
+.category-search-row {
+  margin-bottom: 0.55rem;
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.category-search-row .search-input-box {
+  width: 100%;
+}
+
+.category-search-row .search-input {
+  padding: 0.52rem 2.2rem 0.52rem 2.35rem;
+  font-size: 0.84rem;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(197, 158, 89, 0.28);
+}
+
+[data-theme="light"] .category-search-row .search-input {
+  background: rgba(28, 26, 23, 0.04);
+}
+
+.category-search-row .search-input:focus {
+  border-color: var(--gold-primary);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+@media (max-width: 860px) {
   .category-nav-sticky {
     top: 56px;
-    padding: 0.75rem 0.75rem 0.5rem;
-    border-radius: var(--radius-md);
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 0.5rem;
+    padding: 0.65rem 0 0;
     margin-bottom: 1.5rem;
+  }
+  .category-search-row {
+    width: 100%;
+    margin-bottom: 0.15rem;
+  }
+  .subcategories-tabs-scroll {
+    gap: 1.15rem;
   }
   .subcat-tab-btn {
     font-size: 0.8rem;
-    padding: 0.42rem 0.9rem;
+    padding: 0.55rem 0.05rem 0.72rem;
   }
 }
 
