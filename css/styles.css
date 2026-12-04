@@ -3,7 +3,7 @@
    Modern, Mobile-First, Typography: Jost + DM Sans
    ======================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Jost:wght@500;600;700;800&display=swap');
+/* Tipografía cargada desde <link> en index.html para compatibilidad CSP y rendimiento */
 
 :root {
   /* Aura Palette - Extracted from official Logo Aura */

@@ -1,10 +1,22 @@
-# Temporales y pruebas
+# Herramientas internas y panel local (nunca publicar en GitHub Pages)
+admin.html
+server.py
+AGENTS.md
+.agents/
+
+# Archivos de trabajo, pruebas y multimedia interna
 extracted_test/
 Publicidad/
+assets/perfumes/crops/
+Catálogo Aura.pdf
+Logo Aura.jpeg
+
+# Python y logs
 __pycache__/
 *.py[cod]
 *$py.class
 *.log
+.env
 
 # Sistema operativo
 .DS_Store

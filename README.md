@@ -6,14 +6,13 @@ Catálogo web de fragancias inspirado en alta perfumería, optimizado para naveg
 
 - 📱 **Mobile-First & Responsive**: Experiencia visual tipo app en celulares y adaptada a pantallas de escritorio.
 - 🖤 **Estética de Lujo Aura**: Paleta en negro obsidiana y toques de oro champaña acorde a la identidad de marca oficial.
-- 💎 **59 Fragancias de Alta Gama**: Fotografías completas extraídas sin recortes, filtradas por Dama y Caballero con sus familias olfativas (Dulce, Floral, Cítrica, Amaderada, Oriental, Frutal, etc.).
+- 💎 **59 Fragancias de Alta Gama**: Colecciones Dama, Caballero y Unisex con presentaciones dinámicas HD y familias olfativas organizadas.
 - 🛍️ **Presentaciones Multi-Tamaño**:
-  - **10ml**: $10.000
-  - **30ml**: $22.000
-  - **50ml**: $35.000 *(Presentación Más Vendida)*
-  - **100ml**: $50.000
+  - **10 ml**: $10.000 COP
+  - **30 ml**: $22.000 COP
+  - **50 ml**: $35.000 COP *(Presentación Más Vendida)*
+  - **100 ml**: $50.000 COP
 - 🛒 **Carrito de Compras y Pedido Directo**: Los clientes pueden pedir directamente una fragancia o acumular varios perfumes en el carrito y enviar el pedido consolidado a WhatsApp (+57 313 296 0576).
-- ⚙️ **Panel de Administración (`admin.html`)**: Interfaz para consultar, filtrar y registrar nuevas fragancias con descarga de datos actualizada.
 
 ## 🚀 Despliegue en GitHub Pages
 
