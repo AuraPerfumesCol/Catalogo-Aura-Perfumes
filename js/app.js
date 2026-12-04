@@ -129,6 +129,19 @@ function initDefaultSizes() {
   });
 }
 
+// Instant scroll reset (overrides CSS smooth scrolling across all mobile browsers)
+function scrollToTopInstant() {
+  const html = document.documentElement;
+  const prevBehavior = html.style.scrollBehavior;
+  html.style.scrollBehavior = 'auto';
+  window.scrollTo(0, 0);
+  html.scrollTop = 0;
+  document.body.scrollTop = 0;
+  requestAnimationFrame(() => {
+    html.style.scrollBehavior = prevBehavior;
+  });
+}
+
 // Navigation Functions
 function navigateToPortal() {
   state.currentView = 'portal';
@@ -144,7 +157,7 @@ function navigateToPortal() {
     portalView.classList.add('active');
     categoryView.classList.remove('active');
   }
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  scrollToTopInstant();
 }
 
 function navigateToCategory(categoryKey) {
@@ -153,7 +166,7 @@ function navigateToCategory(categoryKey) {
   state.selectedCategory = safeCategory;
   state.activeSubcategory = 'all';
   state.searchQuery = '';
-  window.location.hash = safeCategory;
+  history.replaceState(null, '', `${window.location.pathname}${window.location.search}#${safeCategory}`);
 
   const searchInput = document.getElementById('categorySearchInput');
   const searchClearBtn = document.getElementById('categorySearchClearBtn');
@@ -170,7 +183,7 @@ function navigateToCategory(categoryKey) {
   updateCategoryHeader();
   renderSubcategoryTabs();
   renderCategorySections();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  scrollToTopInstant();
 }
 
 // Update Category Header Info
@@ -238,6 +251,7 @@ function selectSubcategory(subcatName) {
   state.activeSubcategory = subcatName;
   renderSubcategoryTabs();
   renderCategorySections();
+  scrollToTopInstant();
 }
 
 // Render Distinct, Separated Subcategory Sections (Never Mixed!)
