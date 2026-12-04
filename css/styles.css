@@ -927,41 +927,68 @@ body {
    SUBCATEGORY SECTIONS (SEPARATED, NEVER MIXED)
    ======================================================== */
 .subcategory-section-block {
-  margin-bottom: 3.5rem;
+  margin-top: 2.25rem;
+  margin-bottom: 3.75rem;
+}
+
+.subcategory-section-block:first-child {
+  margin-top: 0.5rem;
 }
 
 .subcategory-section-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid var(--border-subtle);
-  padding-bottom: 0.85rem;
-  margin-bottom: 1.5rem;
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 1.65rem;
+  background: linear-gradient(90deg, rgba(197, 158, 89, 0.16) 0%, rgba(197, 158, 89, 0.04) 68%, transparent 100%);
+  border-left: 4px solid var(--gold-primary);
+  border-bottom: 1px solid rgba(197, 158, 89, 0.32);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.65rem;
+}
+
+[data-theme="light"] .subcategory-section-header {
+  background: linear-gradient(90deg, rgba(168, 129, 58, 0.14) 0%, rgba(168, 129, 58, 0.03) 70%, transparent 100%);
+  border-bottom-color: rgba(168, 129, 58, 0.28);
 }
 
 .subcategory-section-title-wrap {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  flex-wrap: wrap;
   gap: 0.65rem;
 }
 
 .subcategory-title {
-  font-size: 1.45rem;
+  font-size: clamp(1.5rem, 4.6vw, 2.05rem);
   font-weight: 800;
-  letter-spacing: -0.01em;
-  color: var(--text-primary);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .subcategory-badge-count {
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  color: var(--gold-primary);
-  background: rgba(197, 158, 89, 0.1);
-  border: 1px solid var(--border-subtle);
-  padding: 0.2rem 0.6rem;
+  color: var(--gold-light);
+  background: rgba(197, 158, 89, 0.14);
+  border: 1px solid rgba(197, 158, 89, 0.35);
+  padding: 0.28rem 0.78rem;
   border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+[data-theme="light"] .subcategory-badge-count {
+  color: var(--gold-dark);
+  background: rgba(168, 129, 58, 0.12);
 }
 
 /* ========================================================

@@ -296,7 +296,6 @@ function renderCategorySections() {
             <h3 class="subcategory-title">${escapeHtml(subcatName)}</h3>
             <span class="subcategory-badge-count">${subcatPerfumes.length} ${subcatPerfumes.length === 1 ? 'Fragancia' : 'Fragancias'}</span>
           </div>
-          <span style="font-size:0.8rem; color:var(--text-muted);">Aura Parfum Inspire</span>
         </div>
 
         <div class="perfumes-grid">
@@ -526,9 +525,7 @@ function resolveCartItem(entry) {
   const size = VALID_SIZES.includes(entry.size) ? entry.size : '50ml';
   const qty = Math.min(MAX_ITEM_QTY, Math.max(1, Number.parseInt(entry.qty, 10) || 1));
   const officialPrice = Number(perfume.prices && perfume.prices[size]) || 0;
-  const safeImage = isSafeLocalImagePath(perfume.image)
-    ? perfume.image
-    : getBottleImageForPerfume(perfume.gender, size);
+  const safeImage = getBottleImageForPerfume(perfume.gender, size);
 
   return {
     id: perfume.id,
