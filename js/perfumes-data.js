@@ -94,11 +94,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "dama",
-      "unisex"
+      "dama"
     ],
     "subcategory": "Dulces - Gourmand",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 3,
@@ -520,11 +519,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "dama",
-      "unisex"
+      "dama"
     ],
     "subcategory": "Florales",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 7,
@@ -936,11 +934,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "dama",
-      "unisex"
+      "dama"
     ],
     "subcategory": "Cítricos - Frescos",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 11,
@@ -1188,11 +1185,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "dama",
-      "unisex"
+      "dama"
     ],
     "subcategory": "Atalcados",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 13,
@@ -1225,11 +1221,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "dama",
-      "unisex"
+      "dama"
     ],
     "subcategory": "Atalcados",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 14,
@@ -1407,11 +1402,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "caballero",
-      "unisex"
+      "caballero"
     ],
     "subcategory": "Amaderados",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 15,
@@ -1721,11 +1715,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "caballero",
-      "unisex"
+      "caballero"
     ],
     "subcategory": "Frescos",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 18,
@@ -1788,11 +1781,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "caballero",
-      "unisex"
+      "caballero"
     ],
     "subcategory": "Cítricos",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 19,
@@ -1857,11 +1849,10 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "caballero",
-      "unisex"
+      "caballero"
     ],
     "subcategory": "Cítricos",
-    "is_unisex": true
+    "is_unisex": false
   },
   {
     "page": 20,
@@ -2069,10 +2060,288 @@ const PERFUMES_DATA = [
       "100ml": 50000
     },
     "genders": [
-      "caballero",
-      "unisex"
+      "caballero"
     ],
     "subcategory": "Amaderados",
+    "is_unisex": false
+  },
+  {
+    "page": 0,
+    "item": 60,
+    "id": "yakuza",
+    "name": "Yakuza",
+    "inspiration": "Unstoppable Hong Kong · Elivi Parfums",
+    "gender": "caballero",
+    "category": "Amaderados",
+    "family": "amaderados",
+    "notes": [
+      "cuero",
+      "amaderado",
+      "cítrico",
+      "ámbar",
+      "especiado suave"
+    ],
+    "tagline": "Contraste magnético entre salida cítrica vibrante, cuero elegante y maderas profundas",
+    "popular": true,
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "caballero"
+    ],
+    "subcategory": "Amaderados",
+    "is_unisex": false
+  },
+  {
+    "page": 0,
+    "item": 61,
+    "id": "tropico",
+    "name": "Trópico",
+    "inspiration": "Pacific Chill · Louis Vuitton",
+    "gender": "unisex",
+    "category": "Frescura Limpia",
+    "family": "frescura-limpia",
+    "notes": [
+      "cítrico",
+      "aromático",
+      "verde",
+      "afrutados",
+      "fresco"
+    ],
+    "tagline": "Brisa cítrica y verde con cidra, menta fresca, albaricoque e higo jugoso",
+    "popular": true,
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "unisex"
+    ],
+    "subcategory": "Frescura Limpia",
     "is_unisex": true
+  },
+  {
+    "page": 0,
+    "item": 62,
+    "id": "miami",
+    "name": "Miami",
+    "inspiration": "The Most Wanted · Azzaro",
+    "gender": "caballero",
+    "category": "Gourmand Dulces",
+    "family": "gourmand",
+    "notes": [
+      "dulce",
+      "cálido especiado",
+      "caramelo",
+      "amaderado",
+      "ámbar"
+    ],
+    "tagline": "Adicción nocturna con cardamomo vibrante, toffee cremoso y maderas ambaradas",
+    "popular": true,
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "caballero"
+    ],
+    "subcategory": "Gourmand Dulces",
+    "is_unisex": false
+  },
+  {
+    "page": 0,
+    "item": 63,
+    "id": "top_diesel",
+    "name": "Top Diesel",
+    "inspiration": "Ombré Leather · Tom Ford",
+    "gender": "caballero",
+    "category": "Amaderados",
+    "family": "amaderados",
+    "notes": [
+      "cuero",
+      "amaderado",
+      "cálido especiado",
+      "floral blanco",
+      "ámbar"
+    ],
+    "tagline": "Cuero negro impecable con destellos de cardamomo, jazmín sambac y ámbar seco",
+    "popular": true,
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "caballero"
+    ],
+    "subcategory": "Amaderados",
+    "is_unisex": false
+  },
+  {
+    "page": 0,
+    "item": 64,
+    "id": "arabica",
+    "name": "Arábica",
+    "inspiration": "Arabians Tonka · Montale",
+    "gender": "unisex",
+    "category": "Orientales Suaves",
+    "family": "orientales",
+    "notes": [
+      "ámbar",
+      "dulce",
+      "oud",
+      "avainillado",
+      "cálido especiado"
+    ],
+    "tagline": "Opulencia oriental de azafrán, rosa búlgara, oud elegante y haba tonka dulce",
+    "popular": true,
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "unisex"
+    ],
+    "subcategory": "Orientales Suaves",
+    "is_unisex": true
+  },
+  {
+    "page": 0,
+    "item": 65,
+    "id": "citric_flame",
+    "name": "Citric Flame",
+    "inspiration": "Odyssey Mandarin Sky · Armaf",
+    "gender": "caballero",
+    "category": "Cítricos",
+    "family": "citricos",
+    "notes": [
+      "cítrico",
+      "dulce",
+      "caramelo",
+      "cálido especiado",
+      "amaderado"
+    ],
+    "tagline": "Chispa radiante de mandarina fresca fusionada con caramelo cálido y haba tonka",
+    "popular": false,
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "caballero"
+    ],
+    "subcategory": "Cítricos",
+    "is_unisex": false
+  },
+  {
+    "page": 0,
+    "item": 66,
+    "id": "jupiter",
+    "name": "Júpiter",
+    "inspiration": "Art of Universe · Lattafa Pride",
+    "gender": "unisex",
+    "category": "Perfumería Nicho",
+    "family": "nicho",
+    "notes": [
+      "cítrico",
+      "fresco",
+      "afrutados",
+      "especiado suave",
+      "amaderado"
+    ],
+    "tagline": "Estela nicho luminosa con mandarina, jengibre, pera jugosa y cedro ambarado",
+    "popular": true,
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "unisex"
+    ],
+    "subcategory": "Perfumería Nicho",
+    "is_unisex": true
+  },
+  {
+    "page": 0,
+    "item": 67,
+    "id": "roma",
+    "name": "Roma",
+    "inspiration": "Donna Born in Roma · Valentino",
+    "gender": "dama",
+    "category": "Dulces - Gourmand",
+    "family": "gourmand",
+    "notes": [
+      "avainillado",
+      "amaderado",
+      "afrutados",
+      "floral blanco",
+      "dulce"
+    ],
+    "tagline": "Alta costura moderna con vainilla Bourbon, grosella negra y jazmín luminoso",
+    "popular": true,
+    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "dama"
+    ],
+    "subcategory": "Dulces - Gourmand",
+    "is_unisex": false
+  },
+  {
+    "page": 0,
+    "item": 68,
+    "id": "red_soul",
+    "name": "Red Soul",
+    "inspiration": "Swiss Army Classic Red · Victorinox",
+    "gender": "dama",
+    "category": "Frutales",
+    "family": "frutales",
+    "notes": [
+      "afrutados",
+      "aromático",
+      "fresco",
+      "amaderado",
+      "especiado suave"
+    ],
+    "tagline": "Energía vibrante de manzana roja crujiente con menta fresca, lavanda y fondo amaderado",
+    "popular": false,
+    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "prices": {
+      "10ml": 10000,
+      "30ml": 22000,
+      "50ml": 35000,
+      "100ml": 50000
+    },
+    "genders": [
+      "dama"
+    ],
+    "subcategory": "Frutales",
+    "is_unisex": false
   }
 ];

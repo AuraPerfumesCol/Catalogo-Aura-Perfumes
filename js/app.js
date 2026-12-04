@@ -311,9 +311,10 @@ function renderCategorySections() {
 
 // Map gender & presentation size to its official HD studio bottle photo
 function getBottleImageForPerfume(gender, size) {
-  const collection = gender === 'caballero' ? 'caballero' : 'dama';
+  const collection = gender === 'dama' ? 'dama' : 'caballero';
   const safeSize = VALID_SIZES.includes(size) ? size : '50ml';
-  return `assets/brand/envases/envase_${safeSize}_${collection}_hd.jpg`;
+  const cacheBust = safeSize === '100ml' ? '?v=2' : '';
+  return `assets/brand/envases/envase_${safeSize}_${collection}_hd.jpg${cacheBust}`;
 }
 
 function isSafeLocalImagePath(path) {
