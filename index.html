@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Jost:wght@500;600;700;800&display=swap">
 
   <!-- Hoja de estilos con tipografía Jost + DM Sans y paleta Aura -->
-  <link rel="stylesheet" href="css/styles.css?v=7.0">
+  <link rel="stylesheet" href="css/styles.css?v=7.1">
 </head>
 <body>
 
@@ -45,7 +45,7 @@
     <div class="header-inner">
       <a href="#inicio" class="brand-wrapper" id="brandLink" title="Ir al inicio de Aura">
         <div class="brand-icon" aria-label="Aura Logo Oficial">
-          <img src="assets/brand/aura_logo.jpeg" alt="Aura Logo" class="header-brand-img">
+          <img src="assets/brand/aura_logo.jpeg" alt="Aura Logo" class="header-brand-img" decoding="async" width="44" height="44">
         </div>
         <div class="brand-text">
           <h1>AURA</h1>
@@ -93,7 +93,7 @@
         <div class="hero-logo-showcase">
           <div class="hero-logo-glow" aria-hidden="true"></div>
           <div class="hero-logo-frame">
-            <img src="assets/brand/aura_logo.jpeg" alt="AURA · La Esencia de tu Energía" class="hero-logo-img">
+            <img src="assets/brand/aura_logo.jpeg" alt="AURA · La Esencia de tu Energía" class="hero-logo-img" fetchpriority="high" decoding="async" width="160" height="160">
           </div>
         </div>
 
@@ -121,7 +121,7 @@
         
         <!-- Tarjeta 1: Dama -->
         <div class="portal-card portal-card-dama" data-category="dama" role="button" tabindex="0">
-          <div class="portal-card-bg" style="background-image: url('assets/brand/category_dama_bg.jpg');"></div>
+          <div class="portal-card-bg" style="background-image: url('assets/brand/category_dama_bg.webp');"></div>
           <div class="portal-card-overlay"></div>
           <div class="portal-card-content">
             <div class="portal-card-icon" aria-hidden="true">
@@ -156,7 +156,7 @@
 
         <!-- Tarjeta 2: Caballero -->
         <div class="portal-card portal-card-caballero" data-category="caballero" role="button" tabindex="0">
-          <div class="portal-card-bg" style="background-image: url('assets/brand/category_caballero_bg.jpg');"></div>
+          <div class="portal-card-bg" style="background-image: url('assets/brand/category_caballero_bg.webp');"></div>
           <div class="portal-card-overlay"></div>
           <div class="portal-card-content">
             <div class="portal-card-icon" aria-hidden="true">
@@ -189,7 +189,7 @@
 
         <!-- Tarjeta 3: Unisex -->
         <div class="portal-card portal-card-unisex" data-category="unisex" role="button" tabindex="0">
-          <div class="portal-card-bg" style="background-image: url('assets/brand/envases/envase_100ml_caballero_hd.jpg?v=2');"></div>
+          <div class="portal-card-bg" style="background-image: url('assets/brand/envases/envase_100ml_caballero_hd.webp?v=2');"></div>
           <div class="portal-card-overlay"></div>
           <div class="portal-card-content">
             <div class="portal-card-icon" aria-hidden="true">
@@ -227,7 +227,7 @@
         <div class="presentations-grid">
           <div class="presentation-card">
             <div class="presentation-img-wrap">
-              <img src="assets/brand/envases/envase_10ml_dama_hd.jpg" alt="Envase AURA 10 ml" loading="lazy">
+              <img src="assets/brand/envases/envase_10ml_dama_hd.webp" alt="Envase AURA 10 ml" loading="lazy" decoding="async" width="190" height="190">
             </div>
             <div class="presentation-size">10 ml</div>
             <div class="presentation-price">$ 10.000 COP</div>
@@ -238,7 +238,7 @@
 
           <div class="presentation-card">
             <div class="presentation-img-wrap">
-              <img src="assets/brand/envases/envase_30ml_caballero_hd.jpg" alt="Envase AURA 30 ml" loading="lazy">
+              <img src="assets/brand/envases/envase_30ml_caballero_hd.webp" alt="Envase AURA 30 ml" loading="lazy" decoding="async" width="190" height="190">
             </div>
             <div class="presentation-size">30 ml</div>
             <div class="presentation-price">$ 22.000 COP</div>
@@ -250,7 +250,7 @@
           <div class="presentation-card featured">
             <span class="presentation-badge">Más Vendida</span>
             <div class="presentation-img-wrap">
-              <img src="assets/brand/envases/envase_50ml_dama_hd.jpg" alt="Envase AURA 50 ml" loading="lazy">
+              <img src="assets/brand/envases/envase_50ml_dama_hd.webp" alt="Envase AURA 50 ml" loading="lazy" decoding="async" width="190" height="190">
             </div>
             <div class="presentation-size">50 ml</div>
             <div class="presentation-price">$ 35.000 COP</div>
@@ -261,7 +261,7 @@
 
           <div class="presentation-card">
             <div class="presentation-img-wrap">
-              <img src="assets/brand/envases/envase_100ml_caballero_hd.jpg?v=2" alt="Envase AURA 100 ml" loading="lazy">
+              <img src="assets/brand/envases/envase_100ml_caballero_hd.webp?v=2" alt="Envase AURA 100 ml" loading="lazy" decoding="async" width="190" height="190">
             </div>
             <div class="presentation-size">100 ml</div>
             <div class="presentation-price">$ 50.000 COP</div>
@@ -428,7 +428,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="js/perfumes-data.js?v=6.9"></script>
-  <script src="js/app.js?v=6.9"></script>
+  <script src="js/perfumes-data.js?v=7.1" defer></script>
+  <script src="js/app.js?v=7.1" defer></script>
 </body>
 </html>

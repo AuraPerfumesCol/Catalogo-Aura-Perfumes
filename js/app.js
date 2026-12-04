@@ -308,12 +308,12 @@ function renderCategorySections() {
   container.innerHTML = sectionsHtml;
 }
 
-// Map gender & presentation size to its official HD studio bottle photo
+// Map gender & presentation size to its official HD studio bottle photo (WebP optimized)
 function getBottleImageForPerfume(gender, size) {
   const collection = gender === 'dama' ? 'dama' : 'caballero';
   const safeSize = VALID_SIZES.includes(size) ? size : '50ml';
   const cacheBust = safeSize === '100ml' ? '?v=2' : '';
-  return `assets/brand/envases/envase_${safeSize}_${collection}_hd.jpg${cacheBust}`;
+  return `assets/brand/envases/envase_${safeSize}_${collection}_hd.webp${cacheBust}`;
 }
 
 function isSafeLocalImagePath(path) {
@@ -329,7 +329,7 @@ function renderPerfumeCard(p) {
   const activePrice = (p.prices && p.prices[activeSize]) || 35000;
   const formattedPrice = formatPriceCOP(activePrice);
   const bottleImg = getBottleImageForPerfume(p.gender, activeSize);
-  const inspirationImg = `assets/inspirations/${encodeURIComponent(p.id)}.png?v=4`;
+  const inspirationImg = `assets/inspirations/${encodeURIComponent(p.id)}.webp?v=5`;
   const sizeLabel = activeSize.replace('ml', ' ml');
 
   const barWidths = [100, 88, 76, 66, 56];
@@ -344,12 +344,12 @@ function renderPerfumeCard(p) {
         <span class="card-size-pill-hd" id="size-pill-${safeId}">Envase Real · ${escapeHtml(sizeLabel)}</span>
 
         <div class="card-bottle-wrap">
-          <img src="${bottleImg}" alt="${escapeHtml(p.name)} - Envase AURA ${escapeHtml(sizeLabel)}" class="card-bottle-hd" id="bottle-${safeId}" loading="lazy">
+          <img src="${bottleImg}" alt="${escapeHtml(p.name)} - Envase AURA ${escapeHtml(sizeLabel)}" class="card-bottle-hd" id="bottle-${safeId}" loading="lazy" decoding="async" width="240" height="240">
         </div>
 
         <div class="card-inspiration-float" title="Inspiración: ${escapeHtml(p.inspiration)}">
           <span class="card-inspiration-float-label">INSPIRACIÓN</span>
-          <img src="${inspirationImg}" alt="Inspiración ${escapeHtml(p.inspiration)}" class="card-inspiration-img" loading="lazy">
+          <img src="${inspirationImg}" alt="Inspiración ${escapeHtml(p.inspiration)}" class="card-inspiration-img" loading="lazy" decoding="async">
         </div>
 
         <div class="card-zoom-overlay">
@@ -644,7 +644,7 @@ function renderCartItems() {
 
     return `
       <div class="cart-item-card">
-        <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" class="cart-item-img">
+        <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" class="cart-item-img" loading="lazy" decoding="async" width="60" height="60">
         <div class="cart-item-info">
           <div class="cart-item-title">${escapeHtml(item.name)}</div>
           <div class="cart-item-meta">${escapeHtml(item.size)} · ${escapeHtml(item.inspiration)}</div>
@@ -864,9 +864,10 @@ function setupEventListeners() {
     backBtn.addEventListener('click', navigateToPortal);
   }
 
-  // Category Search input
+  // Category Search input (150ms debounce for smooth mobile typing)
   const searchInput = document.getElementById('categorySearchInput');
   const searchClearBtn = document.getElementById('categorySearchClearBtn');
+  let searchDebounceTimer = null;
 
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
@@ -874,12 +875,16 @@ function setupEventListeners() {
       if (searchClearBtn) {
         searchClearBtn.style.display = state.searchQuery ? 'block' : 'none';
       }
-      renderCategorySections();
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = setTimeout(() => {
+        renderCategorySections();
+      }, 150);
     });
   }
 
   if (searchClearBtn) {
     searchClearBtn.addEventListener('click', () => {
+      clearTimeout(searchDebounceTimer);
       if (searchInput) searchInput.value = '';
       state.searchQuery = '';
       searchClearBtn.style.display = 'none';

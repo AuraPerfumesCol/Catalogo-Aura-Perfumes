@@ -23,7 +23,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Dulzura aterciopelada y magnética con destellos dorados",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -55,7 +55,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Un paraíso tropical dulce con crema de coco y almendras",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -86,7 +86,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "La icónica nube dulce de malvavisco, coco y calidez cremosa",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -122,7 +122,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Delicioso helado avainillado con cerezas jugosas",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -156,7 +156,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Cerezas negras licorosas envueltas en cacao tentador",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -192,7 +192,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Burbujeante como el champán con un aura glamurosa",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -228,7 +228,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Poderosa seducción nocturna con haba tonka, nardos y cacao",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -262,7 +262,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "El fenómeno oriental más tierno: crema dulce, frutas y orquídeas",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -298,7 +298,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Miel dorada, pachulí audaz y gardenias sumamente provocativas",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -335,7 +335,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "El himno a la felicidad: iris elegante, praliné y grosellas negras",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -372,7 +372,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Vainilla salada única que evoca una diosa divina e inolvidable",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -407,7 +407,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Ramillete floral dorado de alta costura, radiante y femenino",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -439,7 +439,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Pureza cristalina de flor de loto y frescura acuática zen",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -475,7 +475,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Energía vibrante y optimista con destellos de jazmín y pimienta rosa",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -511,7 +511,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "La rosa turca más codiciada de la perfumería nicho, con lichi y ruibarbo",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -544,7 +544,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Joya translúcida y brillante con granada jugosa y peonías",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -580,7 +580,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Explosión floral romántica y empolvada con sensual doble vainilla",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -612,7 +612,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Melocotón cálido y nostálgico con sándalo y cedro acogedor",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -648,7 +648,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Dulzura frutal irresistible con un fondo cremoso y sensual",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -680,7 +680,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Un estallido jugoso de bayas rojas, frambuesa silvestre y actitud",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -716,7 +716,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Pasión mitológica desbordante con limón siciliano y flor de granado",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -752,7 +752,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Mango suculento tropical con incienso cremoso ultra vanguardista",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -785,7 +785,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Maracuyá púrpura, peonía paradisíaca y energía coqueta y chispeante",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -820,7 +820,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Divertida y dulce mezcla de clementina, grosella y flor de azahar",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -856,7 +856,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "¿Estás en la lista? Ron dulce, maracuyá exótica y exclusividad VIP",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -892,7 +892,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Pasión latina irresistible con acordes de café, manzana y vainilla",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -926,7 +926,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "La brisa fresca del verano mediterráneo en Capri: limón y manzana verde",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -960,7 +960,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Toronja rosa efervescente con orquídea azucarada y espíritu libre",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -996,7 +996,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Frescura juvenil americana con manzano en flor, menta y mandarinas",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1032,7 +1032,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Clásico limpio y revitalizante con melón, lirio de los valles y osmanto",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1068,7 +1068,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Elegancia vigorizante con chispeante cidra, jacinto y madera de teca",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1104,7 +1104,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "El paradigma del lujo parisino: naranja vibrante, rosa y pachulí noble",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1140,7 +1140,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Carácter chypre vintage sensual con musgo de roble y flores exóticas",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1177,7 +1177,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Lujo árabe moderno: sándalo sedoso, bergamota y especias finas",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1213,7 +1213,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Misterioso hechizo empolvado de violetas flotando sobre brisa marina",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1250,7 +1250,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Cremoso como un suspiro: clementina jugosa sobre leche de vainilla y almizcle",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1286,7 +1286,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Cálida y cautivadora como el sol poniente, con melocotón y ámbar envolvente",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1322,7 +1322,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Cuento de hadas mágico con regaliz dulce, anís estrellado y violetas",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1358,7 +1358,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Lingote de magnetismo puro: canela especiada, cuero rubio y ámbar",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1394,7 +1394,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Opulencia oriental con bourbon especiado, café, cacao y maderas nobles",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1430,7 +1430,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "El aroma de la victoria: toronja energizante sobre un fondo marino y laurel",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1466,7 +1466,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Furia y pasión desatada con menta vibrante, manzana verde y haba tonka",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1502,7 +1502,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "El rey de la noche y las conquistas: manzana dulce, canela y vainilla cremosa",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1538,7 +1538,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Futurista y electrizante choque entre lavanda cremosa y limón chispeante",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1569,7 +1569,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Distinción aristocrática y sobriedad amaderada impecable",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1604,7 +1604,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "El legendario 'caza-cumplidos': limón ahumado, abedul negro y presencia imponente",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1639,7 +1639,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Instinto salvaje y sofisticado: bergamota de Calabria y sobredosis de ambroxan",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1674,7 +1674,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Frescura deportiva limpia y relajada con menta acuática y helecho",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1707,7 +1707,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "La máxima expresión de libertad marina: agua salada y cítricos soleados",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1743,7 +1743,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Elegancia masculina atemporal: pomelo incisivo, incienso misterioso y cedro",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1773,7 +1773,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Espíritu mediterráneo revitalizante con bergamota, pimienta de Sichuan y enebro",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1809,7 +1809,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Para el hombre que se atreve a soñar: salvia fresca, manzana y madera profunda",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1841,7 +1841,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "La serenidad del agua viva con yuzu japonés picante y maderas especiadas",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1877,7 +1877,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Dinamismo y adrenalina cítrica con naranja especiada y cardamomo",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1913,7 +1913,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Carisma imponente y oscuro: ron ambarino, tabaco ahumado y cuero exquisito",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1947,7 +1947,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Pasión ardiente de contrastes: mandarina helada con pimienta negra y romero",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -1983,7 +1983,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Impulso de frescura verde energizante con piña helada y menta vigorosa",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2018,7 +2018,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "El clásico moderno del éxito: manzana crujiente, canela tibia y sándalo",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2052,7 +2052,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Alta costura urbana italiana: sal mineral, jengibre y vetiver ahumado",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2083,7 +2083,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Contraste magnético entre salida cítrica vibrante, cuero elegante y maderas profundas",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2114,7 +2114,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Brisa cítrica y verde con cidra, menta fresca, albaricoque e higo jugoso",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2145,7 +2145,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Adicción nocturna con cardamomo vibrante, toffee cremoso y maderas ambaradas",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2176,7 +2176,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Cuero negro impecable con destellos de cardamomo, jazmín sambac y ámbar seco",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2207,7 +2207,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Opulencia oriental de azafrán, rosa búlgara, oud elegante y haba tonka dulce",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2238,7 +2238,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Chispa radiante de mandarina fresca fusionada con caramelo cálido y haba tonka",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2269,7 +2269,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Estela nicho luminosa con mandarina, jengibre, pera jugosa y cedro ambarado",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_caballero_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_caballero_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2300,7 +2300,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Alta costura moderna con vainilla Bourbon, grosella negra y jazmín luminoso",
     "popular": true,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,
@@ -2331,7 +2331,7 @@ const PERFUMES_DATA = [
     ],
     "tagline": "Energía vibrante de manzana roja crujiente con menta fresca, lavanda y fondo amaderado",
     "popular": false,
-    "image": "assets/brand/envases/envase_50ml_dama_hd.jpg",
+    "image": "assets/brand/envases/envase_50ml_dama_hd.webp",
     "prices": {
       "10ml": 10000,
       "30ml": 22000,

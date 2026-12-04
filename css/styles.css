@@ -2148,3 +2148,53 @@ body {
   color: var(--text-muted);
   line-height: 1.5;
 }
+
+/* ========================================================
+   MOBILE PERFORMANCE & 60 FPS SCROLL OPTIMIZATIONS
+   ======================================================== */
+.perfume-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 530px;
+  contain: layout style;
+}
+
+.subcategory-section-block {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 640px;
+}
+
+@media (max-width: 768px) {
+  /* Desactivar capas de desenfoque fijas costosas en GPU móvil sin alterar la estética */
+  .ambient-glow {
+    display: none;
+  }
+
+  .site-header,
+  .category-nav-sticky,
+  .mobile-bottom-bar,
+  .perfume-card,
+  .portal-card,
+  .card-size-pill-hd,
+  .card-inspiration-float,
+  .cart-drawer,
+  .modal-overlay {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .site-header,
+  .category-nav-sticky,
+  .mobile-bottom-bar {
+    background: rgba(12, 12, 14, 0.96);
+  }
+
+  [data-theme="light"] .site-header,
+  [data-theme="light"] .category-nav-sticky,
+  [data-theme="light"] .mobile-bottom-bar {
+    background: rgba(250, 249, 246, 0.97);
+  }
+
+  .card-inspiration-float img {
+    filter: none;
+  }
+}
